@@ -6,7 +6,7 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 - https://www.rstudio.com/products/rstudio/download/#download
 
 2. Create a New Project:
-- File -> New Project... -> Version Control -> Git -> https://github.com/TileDB-Inc/TileDB-R (Create Project)
+- File -> New Project... -> Version Control -> Git -> <GITHUB URL> (Create Project)
 
 3. Build the extension:
 - MenuBar -> Build -> Install and Restart 
