@@ -2,8 +2,7 @@ TileDB-R uses the [Rcpp package](http://www.rcpp.org/) to interface with TileDB'
 
 The purpose of this guide is to show how to set up RStudio for TileDB-R:
 
-1. Download R-Studio:
-- https://www.rstudio.com/products/rstudio/download/#download
+1. [Download R-Studio](https://www.rstudio.com/products/rstudio/download/#download)
 
 2. Create a New Project:
 - File -> New Project... -> Version Control -> Git -> <GITHUB URL> (Create Project)
