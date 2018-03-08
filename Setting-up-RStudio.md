@@ -19,7 +19,7 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 If this works, great! you are ready to contribute to the TileDB-R project.
 
 The general workflow: 
-  * edit the TileDB-R C++ bindings in `tiledb/src`
+  * Edit the TileDB-R C++ bindings in `tiledb/src`
   * Menubar -> Build -> Clean and Rebuild
   * Test changes in the R console REPL
 
