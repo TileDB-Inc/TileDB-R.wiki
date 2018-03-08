@@ -23,7 +23,8 @@ The general workflow:
   * Menubar -> Build -> Clean and Rebuild
   * Test changes in the R console REPL
 
-Additional Info:
+### Additional Info:
+
 https://support.rstudio.com/hc/en-us/articles/200486088-Using-Rcpp-with-RStudio
 
 
