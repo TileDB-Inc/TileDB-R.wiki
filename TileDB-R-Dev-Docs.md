@@ -1,1 +1,0 @@
-TileDB-R Developer Documentation
