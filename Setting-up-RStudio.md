@@ -1,4 +1,4 @@
-TileDB-R uses the [Rcpp package](http://www.rcpp.org/) to interface with TileDB's C++ API.  [RStudio](https://www.rstudio.com/products/RStudio/) is an freely available R IDE that greatly simplifies R development, building and testing R packages.  RStudio includes built in support for Rcpp.
+TileDB-R uses the [Rcpp package](http://www.rcpp.org/) to interface with TileDB's C++ API.  [RStudio](https://www.rstudio.com/products/RStudio/) is an freely available R IDE that greatly simplifies building and testing R packages.  RStudio includes built in support for Rcpp.
 
 The purpose of this guide is to show how to set up RStudio for TileDB-R:
 
