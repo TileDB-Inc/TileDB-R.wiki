@@ -10,10 +10,10 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 3. Build the extension:
 - MenuBar -> Build -> Install and Restart 
 
-3.) Test the built extension:
+4. Test the built extension:
 - R Console -> `tiledb_version()` 
 
-4.) Check that the docs were built correctly
+5. Check that the docs were built correctly
 - R Console -> `help(tiledb_version)` -> Check the "Help" Pane
 
 If this works, great! you are ready to contribute to the TileDB-R project.
