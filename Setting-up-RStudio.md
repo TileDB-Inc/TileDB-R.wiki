@@ -16,12 +16,16 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 5. Check that the docs were built correctly
 - R Console -> `help(tiledb_version)` -> Check the "Help" Pane
 
+6. Run the tests:
+- MenuBar -> Build -> TestPackage
+
 If this works, great! you are ready to contribute to the TileDB-R project.
 
 The general workflow: 
   * Edit the TileDB-R C++ bindings in `tiledb/src`
-  * Menubar -> Build -> Clean and Rebuild
+  * MenuBar -> Build -> Clean and Rebuild
   * Test changes in the R console REPL
+  * Add and run tests with MenuBar -> Build -> Test Package
 
 ### Additional Info:
 
