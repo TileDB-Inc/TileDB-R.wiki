@@ -31,7 +31,7 @@ The general workflow:
   * Edit the TileDB-R C++ bindings in `tiledb/src`
   * MenuBar -> Build -> Clean and Rebuild
   * Test changes in the R console REPL
-  * Add and run tests with MenuBar -> Build -> Test Package
+  * Run tests with MenuBar -> Build -> Test Package
 
 ### Additional Info:
 
