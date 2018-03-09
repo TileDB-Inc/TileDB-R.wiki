@@ -10,10 +10,13 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 2. Create a New Project:
 - File -> New Project... -> Version Control -> Git -> Add TileDB-Py Github URL -> Create Project
 
-3. Build the extension:
+3. Install Dependencies:
+- MenuBar -> Tools -> Install packages.. (Rcpp + testthat + rdoxygen)
+
+4. Build the extension:
 - MenuBar -> Build -> Install and Restart 
 
-4. Test the built extension:
+5. Test the built extension:
 - R Console -> `tiledb_version()` 
 
 5. Check that the docs were built correctly
