@@ -35,7 +35,7 @@ The general workflow:
 
 ### Additional Info:
 
-https://support.rstudio.com/hc/en-us/articles/200486088-Using-Rcpp-with-RStudio
-http://adv-r.had.co.nz/Rcpp.html
+- https://support.rstudio.com/hc/en-us/articles/200486088-Using-Rcpp-with-RStudio
+- http://adv-r.had.co.nz/Rcpp.html
 
 
