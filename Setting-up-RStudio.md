@@ -16,6 +16,11 @@ The purpose of this guide is to show how to set up RStudio for TileDB-R:
 4. Build the extension:
 - MenuBar -> Build -> Install and Restart 
 
+If TileDB is installed in a non-standard location you need to pass `configure` the explicit path: 
+-MenuBar -> Build -> Configure Build Tools -> R CMD install additional options:
+    
+`--configure-args='--with-tiledb=/path/to/tiledb'`
+
 5. Test the built extension:
 - R Console -> `tiledb_version()` 
 
