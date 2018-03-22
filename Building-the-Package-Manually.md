@@ -2,15 +2,15 @@ All of these commands should be executed in the project root directory
 
 To build the package:
 
-    R CMD INSTALL --no-multiarch --with-keep.source TileDB-R
+    R CMD INSTALL --no-multiarch --with-keep.source .
 
 To clean and build the package: 
 
-    R CMD INSTALL --no-multiarch --with-keep.source TileDB-R
+    R CMD INSTALL --no-multiarch --with-keep.source .
 
 To build the package with a version of TileDB installed on a non-standard path:
 
-    R CMD INSTALL --no-multiarch --with-keep.source --configure-args='--with-tiledb=/path/to/tiledb/' TileDB-R
+    R CMD INSTALL --no-multiarch --with-keep.source --configure-args='--with-tiledb=/path/to/tiledb/' .
 
 To run the package tests:
 
