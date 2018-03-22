@@ -20,4 +20,4 @@ To run the package tests:
 To check the package:
     
     library(devtools)
-    devtools::check(document = FALSE)
+    devtools::check()
