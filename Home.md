@@ -1,6 +1,6 @@
 Welcome to the TileDB-R wiki!
 
-Useful Links for Developing R extensions with Rcpp:
+## Useful Links for Developing R extensions with Rcpp:
 
 R configure / build instructions:
 (covers autoconf)
