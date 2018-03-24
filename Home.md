@@ -4,23 +4,23 @@ Useful Links for Developing R extensions with Rcpp:
 
 R configure / build instructions:
 (covers autoconf)
-https://cran.r-project.org/doc/manuals/R-exts.html#Configure-and-cleanup
+* https://cran.r-project.org/doc/manuals/R-exts.html#Configure-and-cleanup
 
 R C Internals
-http://adv-r.had.co.nz/C-interface.html
+* http://adv-r.had.co.nz/C-interface.html
 
 C API / TYPEOF
-http://adv-r.had.co.nz/C-interface.html
+* http://adv-r.had.co.nz/C-interface.html
 
 SEXP TYPEOF Cheetsheet
-https://cran.r-project.org/doc/manuals/r-release/R-ints.html#SEXPTYPEs
+* https://cran.r-project.org/doc/manuals/r-release/R-ints.html#SEXPTYPEs
 
 Rcpp
-http://gallery.rcpp.org/
-https://teuder.github.io/rcpp4everyone_en/
-http://yixuan.cos.name/rcpp-note/index.html
+* http://gallery.rcpp.org/
+* https://teuder.github.io/rcpp4everyone_en/
+* http://yixuan.cos.name/rcpp-note/index.html
 
 TYPEOF(SEXP): return types:
-https://stackoverflow.com/questions/33601777/rcppdataframe-find-column-type
-http://gallery.rcpp.org/articles/rcpp-wrap-and-recurse/
+* https://stackoverflow.com/questions/33601777/rcppdataframe-find-column-type
+* http://gallery.rcpp.org/articles/rcpp-wrap-and-recurse/
 
