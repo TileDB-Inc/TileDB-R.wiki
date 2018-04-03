@@ -2,6 +2,9 @@ Welcome to the TileDB-R wiki!
 
 ## Useful Links for Developing R extensions with Rcpp:
 
+R Packaging:
+* http://r-pkgs.had.co.nz/
+
 R configure / build instructions:
 (covers autoconf)
 * https://cran.r-project.org/doc/manuals/R-exts.html#Configure-and-cleanup
