@@ -2,6 +2,10 @@ Welcome to the TileDB-R wiki!
 
 ## Useful Links for Developing R extensions with Rcpp:
 
+S4 Classes:
+* http://adv-r.had.co.nz/OO-essentials.html#s4
+* https://www.bioconductor.org/help/course-materials/2010/AdvancedR/S4InBioconductor.pdf
+
 R Packaging:
 * http://r-pkgs.had.co.nz/
 
@@ -14,10 +18,6 @@ R C Internals
 
 C API / TYPEOF
 * http://adv-r.had.co.nz/C-interface.html
-
-S4 Classes:
-* http://adv-r.had.co.nz/OO-essentials.html#s4
-* https://www.bioconductor.org/help/course-materials/2010/AdvancedR/S4InBioconductor.pdf
 
 SEXP TYPEOF Cheetsheet
 * https://cran.r-project.org/doc/manuals/r-release/R-ints.html#SEXPTYPEs
