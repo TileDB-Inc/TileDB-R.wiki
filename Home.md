@@ -6,6 +6,9 @@ S4 Classes:
 * http://adv-r.had.co.nz/OO-essentials.html#s4
 * https://www.bioconductor.org/help/course-materials/2010/AdvancedR/S4InBioconductor.pdf
 
+S4 / R NAMESPACE:
+* http://r-pkgs.had.co.nz/namespace.html
+
 R Packaging:
 * http://r-pkgs.had.co.nz/
 
