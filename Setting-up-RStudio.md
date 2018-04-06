@@ -32,11 +32,20 @@ If TileDB is installed in a non-standard location you need to pass `configure` t
 
 If this works, great! you are ready to contribute to the TileDB-R project.
 
-The general workflow: 
+The general workflows:
+
+C++ package code:
   * Edit the TileDB-R C++ bindings in `tiledb/src`
   * MenuBar -> Build -> Clean and Rebuild
   * Test changes in the R console REPL
   * Run tests with MenuBar -> Build -> Test Package
+
+R code:
+   * Edit the TileDB-R R source code in `tiledb/R`
+   * if **no** @exports were added: MenuBar -> LoadAll
+   * if @exports were added: 
+       - MenuBar-> Build -> Document (Generates new NAMESPACE)
+       - MenuBar -> Build -> LoadAll 
 
 ### Additional Info:
 
