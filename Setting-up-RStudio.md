@@ -30,6 +30,9 @@ If TileDB is installed in a non-standard location you need to pass `configure` t
 6. Run the tests:
 - MenuBar -> Build -> TestPackage
 
+7. Turn off saving / loading the "R workspace" automatically:
+- Tools -> Global options -> Restore .RData (No) / Save .RData (No)
+
 If this works, great! you are ready to contribute to the TileDB-R project.
 
 The general workflows:
