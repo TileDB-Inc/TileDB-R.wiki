@@ -1,4 +1,7 @@
-TileDB-R uses [pkgdown](http://pkgdown.r-lib.org/) to build static documentation for the package: 
+TileDB-R uses [pkgdown](http://pkgdown.r-lib.org/) to build static documentation for the package.
+The docs are hosted using Github Pages enabled through the TileDB-R repo.
+
+[https://tiledb-inc.github.io/TileDB-R/](https://tiledb-inc.github.io/TileDB-R/)
 
 ## Installation
 ```R
