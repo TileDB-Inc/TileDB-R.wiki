@@ -11,8 +11,13 @@ To check the package from the tar.gz file:
 
     R CMD check tiledb_*tar.gz       # possibly specify the version here
 
-To install directly from the source directory, keeping source attributes (which is helpful for debugging) 
+To install directly from the source directory
 and with a version of TileDB installed on a non-standard path:
 
-    R CMD INSTALL --with-keep.source --configure-args='--with-tiledb=/path/to/tiledb/' .
+    R CMD INSTALL --configure-args='--with-tiledb=/path/to/tiledb/' .
 
+Other argument can be set as usual, for example keeping source attributes (which is helpful for debugging) 
+
+    R CMD INSTALL --with-keep.source  .
+
+and combined as needed. See `R CMD INSTALL --help` or `R CMD check --help` as usual.
