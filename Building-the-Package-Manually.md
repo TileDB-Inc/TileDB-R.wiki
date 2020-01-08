@@ -1,23 +1,17 @@
-All of these commands should be executed in the project root directory
+All of these commands should be executed in the project root directory.  We use the [common R commands](https://cran.r-project.org/doc/manuals/r-release/R-exts.html#Package-structure) here, alternative modes are 
+offered by add-ons such as the RStudio IDE, or the devtools and related packages.
 
-To build the package:
+To build the package tar.gz file:
 
-    R CMD INSTALL --no-multiarch --with-keep.source .
+    R CMD build .
 
-To clean and build the package: 
+which creates the standard tar.gz file under the version number given in the DESCRIPTION file.
 
-    R CMD INSTALL --no-multiarch --with-keep.source .
+To check the package from the tar.gz file:
 
-To build the package with a version of TileDB installed on a non-standard path:
+    R CMD check tiledb_*tar.gz       # possibly specify the version here
+
+To install directly from the source directory, and with a version of TileDB installed on a non-standard path:
 
     R CMD INSTALL --no-multiarch --with-keep.source --configure-args='--with-tiledb=/path/to/tiledb/' .
 
-To run the package tests:
-
-    library(devtools) 
-    devtools::test()
-
-To check the package:
-    
-    library(devtools)
-    devtools::check()
