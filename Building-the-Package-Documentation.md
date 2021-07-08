@@ -21,3 +21,10 @@ pkgdown::build_site()
 
 Customization of output is defined in the toplevel `_pkgdown.yml` file.
 
+It may be useful to define a local helper script to update the docs:
+```
+#!/usr/bin/Rscript
+​
+library(pkgdown)
+build_site()
+```
