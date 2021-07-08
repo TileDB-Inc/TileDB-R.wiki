@@ -1,6 +1,6 @@
-# Docstrings
+# Inline documentation
 
-[Roxygen2](https://cran.r-project.org/web/packages/roxygen2/index.html) is used for docstring building and doc generation.  TileDB-R uses the Roxygen2's [markdown support](https://cran.r-project.org/web/packages/roxygen2/vignettes/markdown.html) for writing R docstrings.
+[Roxygen2](https://cran.r-project.org/web/packages/roxygen2/index.html) is used for doc generation.  TileDB-R uses the Roxygen2's [markdown support](https://cran.r-project.org/web/packages/roxygen2/vignettes/markdown.html) for writing inline documentation.
 
 # Website
 TileDB-R uses [pkgdown](http://pkgdown.r-lib.org/) to build static documentation for the package.
